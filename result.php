@@ -5,4 +5,4 @@
 //    $third = strip_tags($_POST['users']['third']);
 //    echo "first:".$first."<br>second:".$second."<br>third:".$third;
 //}
-//            проверка git
+//            проверка git2.1
